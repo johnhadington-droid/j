@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>H A Z E · Estilo audaz</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,700;14..32,800;14..32,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="big-wrapper">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="big-header">
+
+            <div class="logo">
+                HA<span>ZE</span>
+            </div>
+
+            <!-- MENÚ VISITANTE -->
+            <div class="nav-links" id="menuVisitante">
+
+                <a href="#" onclick="mostrarInicio(event)">
+                    Inicio
+                </a>
+
+                <a href="#">
+                    Shop
+                </a>
+
+                <a href="#">
+                    Big Style
+                </a>
+
+                <a href="#">
+                    Contacto
+                </a>
+
+                <a href="#"
+                   class="nav-cta"
+                   id="openModalBtn">
+                    🔴 LIVE
+                </a>
+
+            </div>
+
+
+            <!-- MENÚ USUARIO -->
+            <div class="nav-links user-menu hidden"
+                 id="menuUsuario">
+
+                <a href="#" onclick="mostrarInicio(event)">
+                    Inicio
+                </a>
+
+                <a href="#">
+                    Shop
+                </a>
+
+                <a href="#"
+                   onclick="mostrarPerfil(event)"
+                   id="usuarioNombre">
+                    👤 Usuario
+                </a>
+
+                <a href="#"
+                   onclick="mostrarPerfil(event)">
+                    Mi perfil
+                </a>
+
+                <a href="#"
+                   onclick="cerrarSesion(event)">
+                    🚪 Salir
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero" id="inicio">
+
+            <h1>
+                <span class="HAZE-glow">HA</span>ZE
+            </h1>
+
+            <p>
+                <strong>
+                    • Talla única: imposible de ignorar •
+                </strong>
+
+                <br>
+
+                Estilo, actitud y presencia sin filtros.
+            </p>
+
+            <div class="hero-badge">
+
+                <span class="badge-item">
+                    🔥 Edición Limitada
+                </span>
+
+                <span class="badge-item">
+                    ⚡ Envío gratis
+                </span>
+
+                <span class="badge-item">
+                    🏆 100% BigDude
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CARDS ================= -->
+
+        <div class="big-section">
+
+            <div class="big-card">
+
+                <span class="emoji-big">
+                    🧢
+                </span>
+
+                <h3>
+                    Big Fit
+                </h3>
+
+                <p>
+                    Siluetas amplias, tejidos robustos.
+                    Para los que ocupan espacio con estilo.
+                </p>
+
+                <span class="big-tag">
+                    #oversize
+                </span>
+
+            </div>
+
+
+            <div class="big-card">
+
+                <span class="emoji-big">
+                    💪
+                </span>
+
+                <h3>
+                    Actitud
+                </h3>
+
+                <p>
+                    No es solo ropa, es una declaración.
+                    Seguridad y carácter en cada prenda.
+                </p>
+
+                <span class="big-tag">
+                    #bigenergy
+                </span>
+
+            </div>
+
+
+            <div class="big-card">
+
+                <span class="emoji-big">
+                    🌟
+                </span>
+
+                <h3>
+                    Élite
+                </h3>
+
+                <p>
+                    Diseños exclusivos, producción limitada.
+                    Solo para los que marcan la diferencia.
+                </p>
+
+                <span class="big-tag">
+                    #ediciónespecial
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= CTA ================= -->
+
+        <div class="big-cta">
+
+            <div>
+
+                <h2>
+                    HAZE·
+                </h2>
+
+                <p>
+                    🔹 Suscríbete y accede al drop anticipado
+                </p>
+
+            </div>
+
+            <button
+                class="btn-big"
+                id="openModalBtn2">
+
+                Quiero ser BIG
+
+            </button>
+
+        </div>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="big-footer">
+
+            <div>
+
+                © 2026
+
+                <span style="color:#facc15; font-weight:700;">
+                    BigDude
+                </span>
+
+                · Hecho para los que destacan
+
+            </div>
+
+
+            <div class="footer-socials">
+
+                <a href="#">
+                    IG
+                </a>
+
+                <a href="#">
+                    X
+                </a>
+
+                <a href="#">
+                    YT
+                </a>
+
+                <a href="#">
+                    TK
+                </a>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+
+    <!-- =====================================================
+         MODAL DE REGISTRO
+    ====================================================== -->
+
+    <div
+        id="registroModal"
+        class="modal">
+
+        <div class="modal-content">
+
+            <span
+                class="modal-close"
+                id="closeModalBtn">
+
+                &times;
+
+            </span>
+
+
+            <h2>
+                🔥 RICH REGISTER
+            </h2>
+
+
+            <p>
+                Únete a la élite.
+                Recibe acceso anticipado y ofertas exclusivas.
+            </p>
+
+
+            <form id="registroForm">
+
+                <label for="nombre">
+                    Nombre completo
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Tu nombre"
+                    required>
+
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="tu@email.com"
+                    required>
+
+
+                <label for="password">
+                    Contraseña
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Mínimo 6 caracteres"
+                    minlength="6"
+                    required>
+
+
+                <button
+                    type="submit"
+                    class="btn-register">
+
+                    Registrarme
+
+                </button>
+
+
+                <div
+                    id="mensajeModal"
+                    class="mensaje">
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         MODAL DE PERFIL
+    ====================================================== -->
+
+    <div
+        id="perfilModal"
+        class="modal">
+
+        <div class="modal-content perfil-content">
+
+            <span
+                class="modal-close"
+                id="closePerfilBtn">
+
+                &times;
+
+            </span>
+
+
+            <div class="perfil-avatar">
+                👤
+            </div>
+
+
+            <h2>
+                MI PERFIL
+            </h2>
+
+
+            <div class="perfil-info">
+
+                <div class="perfil-item">
+
+                    <span>
+                        Nombre
+                    </span>
+
+                    <strong id="perfilNombre">
+                        Usuario
+                    </strong>
+
+                </div>
+
+
+                <div class="perfil-item">
+
+                    <span>
+                        Email
+                    </span>
+
+                    <strong id="perfilEmail">
+                        usuario@email.com
+                    </strong>
+
+                </div>
+
+
+                <div class="perfil-item">
+
+                    <span>
+                        Estado
+                    </span>
+
+                    <strong class="estado-activo">
+                        ● Cuenta activa
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="btn-register"
+                id="btnConfiguracion">
+
+                ⚙️ Configuración
+
+            </button>
+
+
+            <button
+                class="btn-register btn-salir"
+                id="btnCerrarSesion">
+
+                🚪 Cerrar sesión
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
